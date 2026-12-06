@@ -1,0 +1,4 @@
+build_out/
+DerivedData/
+.DS_Store
+xcuserdata/
